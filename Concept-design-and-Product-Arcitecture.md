@@ -699,10 +699,10 @@ href="file:///C:/Users/rekha/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
+	{size:595.3pt 841.9pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -751,6 +751,8 @@ TEAM5 | Functions   from User Perspective | Functions   from Designer perspectiv
 4 | how   will the bot draw rangoli? |  
 
 
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <!--EndFragment-->
 </body>
