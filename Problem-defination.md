@@ -772,3 +772,10 @@ div.WordSection1
 
 </html>
 
+Objective Definition: The Rangoli Bot is a portable, eco-friendly device designed using recyclable materials to ensure sustainability. It features a dedicated container to hold rangoli powder and is engineered to draw patterns smoothly without leaving gaps. Compact and user-friendly, the bot makes rangoli creation effortless while promoting environmental responsibility.
+
+Constraint Definition: The Rangoli Bot is a compact, affordable device built within a ₹6,000 budget. It weighs around 2 kg, has a size of 1.5 cubic feet, and creates single-colored rangoli in both dotted and free-hand styles. With a 250 g capacity and a powder level sensor, it ensures smooth operation. The bot also includes modern connectivity options like Bluetooth, Wi-Fi, and other interfaces, allowing easy control from multiple devices.
+
+Function Definition: The Rangoli Bot is a semi-automatic machine equipped with a hopper-style container to hold rangoli powder, along with sensors that monitor its level for smooth operation. It uses motors to move and adjust its coordinates precisely, while a nozzle mechanism dispenses the powder evenly to create designs. The bot is designed to be efficient and user-friendly, with an indicator that signals when the rangoli drawing is complete.
+
+
